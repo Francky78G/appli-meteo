@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>App Météo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js"defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1>🌤️ App Météo</h1>
+
+    <form id="search-form">
+      <input type="text" id="city-input" placeholder="Entrez une ville..." autocomplete="off" />
+      <button id="get-weather" type="submit">Rechercher</button>
+    </form>
+
+    <section id="result" class="result"></section>
+    <div id="error" class="error" aria-live="polite"></div>
+  </main>
+</body>
+</html>
